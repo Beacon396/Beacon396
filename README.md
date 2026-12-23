@@ -1,16 +1,15 @@
-## Hi there 👋
+# Good morning, I'm Beacon396 🔥
 
-<!--
-**Beacon396/Beacon396** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+iOS developer · native Serbian, learning Estonian
 
-Here are some ideas to get you started:
+Hello world, I'm a cloud engineer. Learning in public. Java tinkerer.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Things I build with:** Haskell, JavaScript & React, SQL, C++ & Python, Swift, Rust & WebAssembly, Python & SQL
+
+**Off-screen:** Big on blogging. A firm believer in good documentation.
+
+**About me:** iOS developer · Python & pandas.
+
+**On my radar:** automation and self-hosting
+
+Feel free to reach out if something here resonates.
